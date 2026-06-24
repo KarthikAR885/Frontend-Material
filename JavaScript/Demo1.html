@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipualtion</title>
+</head>
+<body>
+    <a href="https://google.com">Google</a>
+    <br>
+    <br>
+    <button onClick="setAtt()">SetAttribute</button>
+    <button onClick="getAtt()">GetAttribute</button>
+    <button onClick ="removeAtt()">RemoveAttribute</button>
+
+    <script>
+       let link = document.querySelector("a");
+        function setAtt() {
+            link.setAttribute("href","https://instagram.com");
+            link.innerText = "Instagram";
+        }
+        function getAtt() {
+            let url = link.getAttribute("href");
+            alert("URL is: " + url);
+        }
+        function removeAtt() {
+            link.removeAttribute("href");
+            alert("attribute removed");
+        }
+    </script>
+</body>
+</html>

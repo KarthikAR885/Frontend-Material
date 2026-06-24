@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassLists in JS</title>
+    <style>
+        .highlight {
+            background-color: yellow;
+            color: red;
+            font-style:italic;
+        }
+    </style>
+</head>
+<body>
+    <h1 id="text">Hello Everyone</h1>
+    <button onClick="addClass()">Add Style</button>
+    <button onClick="removeClass()">Remove Style</button>
+    <button onClick="toggleClass()">Toggle Style</button>
+    <button onClick="containClass()">Contain Style</button>
+    <br>
+    <br>
+
+    <script>
+        const txt = document.getElementById("text");
+        function addClass() {
+            txt.classList.add("highlight");
+        }
+        function removeClass() {
+            txt.classList.remove("highlight");
+        }
+        function toggleClass() {
+            txt.classList.toggle("highlight");
+        }
+        function containClass() {
+            if(txt.classList.contains("highlight")) {
+                alert("highlight has been applied");
+            }
+            else {
+                alert("highlight has not been applied");
+            }
+        }
+    </script>
+</body>
+</html>

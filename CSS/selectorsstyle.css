@@ -1,0 +1,61 @@
+/* Universal selector */
+* {
+    font-style:italic;
+    color:blue;
+}
+
+/* Type/tag selector */
+p {
+    background-color: yellow;
+}
+h3 {
+    text-align: center;
+}
+
+/* id selector */
+#para {
+    text-align: center;
+}
+/*class selector*/
+
+.redpara{
+    color:red;
+}
+.line{
+    text-decoration: underline;
+}
+
+/*group selector*/
+h1,h3,h5{
+    background-color: antiquewhite;
+    font-style: italic;
+}
+
+/*attribute selectors*/
+input[type="email"] {
+    background-color: grey;
+}
+
+/*descendant selector*/
+div p{
+    color:blue;
+    font-size: 18px;
+}
+
+/*child selector*/
+ul > li {
+    color:red;
+    list-style-type:circle
+}
+
+/*adjacent sib sel*/
+/*h2 + p{
+    color: green;
+    font-style: italic;
+}
+
+/*general sib sel*/
+h2 ~ p{
+    color:purple;
+    font-size: 16px;
+}

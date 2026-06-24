@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Captcha from</title>
+</head>
+<body>
+    
+    <center><form action="#" method="post" autocomplete="on">
+        <br>
+        <fieldset>
+            <legend>Personal Information</legend>
+        <h2>Captcha form</h2>
+        <label for="captcha">Enter Captcha:</label>
+        <input type="text" id="captcha" placeholder="enter captcha" name="captcha">
+        <br>
+        <br>
+        <label for="username">Username:</label>
+        <input type="text" placeholder="Enter Name..." id="username" name="un">
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email" placeholder="Enter Email" name="email">
+        <br>
+        <br>
+        <label for="pw">Password: <span style="color:red">*</span></label>
+        <input type="password" placeholder="Enter password" name="pw" required>
+        <br>
+        <br>
+        <label>Mobile:</label>
+        <input type="tel">
+        <br>
+        <br>
+        <label>Age:</label>
+        <input type="number" min="1" max="100">
+        <br>
+        <br>
+        <label>Date Of Birth:</label>
+        <input type="date">
+        <br>
+        <br>
+        </fieldset>
+        <fieldset>
+        <legend>general Information:</legend>
+        <label>Date of Birth with time:</label>
+        <input type="datetime-local">
+        <br>
+        <br>
+        <label>Profile Url:</label>
+        <input type="url">
+        <br>
+        <br>
+        <label>Other:</label>
+        <input type="image" src="/HTML/Media/fire.jpg">
+        <br>
+        <br>
+        <label>Upload PAN Card</label>
+        <input type="file" accept=".jpg, .png, .jpeg, .pdf">
+        <br>
+        <br>
+        <label for="range">Rate 1 out of 5:</label>
+        <input type="range" min="1" max="5" name="range" value="0">
+        <br>
+        <br>
+        <label><input type="checkbox" name="opt1" value="cash">Cash</label>
+        <label><input type="checkbox" name="opt2" value="upi">UPI</label>
+        <br>
+        <br>
+        <label>Gender:</label>
+        <label><input type="radio" name="opt" value="male">Male</label>
+        <label><input type="radio" name="opt" value="female">Female</label>
+        <br>
+        <br>
+        <label>Search</label>
+        <input type="search">
+        <br>
+        <br>
+        <label for="tech1">Choose the tech stack:</label>
+        <select name="tech" id="tech1" multiple>
+            <option value="html">Html</option>
+            <option value="Css">CSS</option>
+            <option value="JS">Javascript</option>
+        </select>
+       </fieldset>
+        <br>
+        <br>
+        <label for="comments">Comments:</label>
+        <textarea id="cpmments" rows="5" cols="40" placeholder="enter the comments.." name="comments" id="comments"></textarea>
+        <br>
+        <br>
+        <input type="submit"> &nbsp; &nbsp; &nbsp;
+        <button type="reset">Cancel</button>
+        <button type="disaled" disabled>disabled button:</button>
+        <br>
+        <br>
+    </form></center>
+</body>
+</html>

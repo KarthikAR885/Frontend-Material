@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <style>
+        #myDiv {
+            width:100px;
+            height:100px;
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <h2>Mouse Events</h2>
+    <br>
+    <div id = "myDiv"></div>
+    <br>
+    <input type="text" >
+    <br>
+    <br>
+
+    <form>
+        <label>Enter name:</label>
+        <input type="text" id="myinput">
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+        <br>
+        <br>
+    </form>
+    <script>
+        //Form Events
+        document.querySelector("form").addEventListener("submit",(e)=>{
+            e.preventDefault();
+            alert("Form submitted Successfully");
+        });
+        document.querySelector("#myinput").addEventListener("focus",()=>{
+            console.log("input field focused!");
+        });
+        document.querySelector("#myinput").addEventListener("blur",()=>{
+            console.log("input field not focused");
+        });
+        document.querySelector("#myinput").addEventListener('change',(e)=>{
+            console.log(`Input changed to: ${e.target.value}`);
+        });
+        document.querySelector("#myinput").addEventListener("input",(e)=>{
+            console.log(`The input is ${e.target.value}`);
+        })
+
+        //Mouse events
+        let box= document.getElementById("myDiv");
+         box.addEventListener("click", ()=>{
+            box.style.backgroundColor ='red';
+         }) ;
+         
+         box.addEventListener("dblclick", ()=>{
+            box.style.backgroundColor='green';
+            box.innerText='User dbl clicked';
+         });
+         box.addEventListener("mouseover",()=>{
+            box.style.backgroundColor="blue";
+         });
+         box.addEventListener("mouseout",()=>{
+            box.style.backgroundColor="yellow";
+         });
+         box.addEventListener("mousemove", (e)=>{
+            box.innerText=`X value:${e.offsetX} and Y value:${e.offsetY}`;
+         });
+
+         //keyboard Events
+         let i= document.querySelector("input");
+         i.addEventListener("keydown",(event)=>{
+            console.log("The key pressed is", event.key);
+         });
+         i.addEventListener("keyup", (event)=>{
+            console.log("the key released is", event.key);
+         });
+         i.addEventListener("keypress",(event)=>{
+            const pattern = /^[a-zA-Z]$/;
+            if(!pattern.test(event.key)) {
+                event.preventDefault();
+            }
+         });
+
+         //Window Events
+         window.addEventListener("DOMContentLoaded",() =>{
+           alert("Conetent Loaded SuccessFully");
+         })
+         window.addEventListener("resize",()=>{
+            alert("Window resized");
+         })
+         window.addEventListener("scroll", ()=>{
+            console.log("Window scrolled",window.scrollY)
+         });
+    </script>
+</body>
+</html>

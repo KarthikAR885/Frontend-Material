@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gradient</title>
+    <style>
+        #lg {
+            width: 300px;
+            height: 300px;
+            background-color: red;
+            /* background: linear-gradient(45deg,red,yellow,green); */
+            background: linear-gradient(to right 20%, red 50%, yellow 50%,green 100%);
+        }
+        #rg {
+            width: 300px;
+            height: 300px;
+            background-color: green;
+            /* background: radial-gradient(circle, red, yellow); */
+            /* background: radial-gradient(green, yellow); */
+            background: radial-gradient(circle at top left, red,orange, yellow);
+        }
+        #cg {
+            width: 300px;
+            height: 300px;
+            background-color: green;
+            /* background: conic-gradient(red, yellow, green); */
+            /* background: conic-gradient(red 0deg 90deg,blue 90deg 180deg,green 180deg 300deg,yellow 300deg 360deg); */
+            background: conic-gradient(from 90deg at top left, red, orange, yellow);
+        }
+        </style>
+</head>
+<body>
+    <h1>Linear Gradient</h1>
+    <div id="lg"></div>
+    <h1>Radial Gradient</h1>
+    <div id="rg"></div>
+    <h1>Conical Gradient</h1>
+    <div id="cg"></div>
+</body>
+</html>

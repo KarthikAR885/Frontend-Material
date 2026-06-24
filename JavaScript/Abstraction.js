@@ -1,0 +1,19 @@
+class coffeeMachine {
+    boilWater() {
+        console.log("Boiling water");
+    }
+    addCoffee() {
+        console.log("Adding coffee");
+    }
+    addMilk(){
+        console.log("Adding milk");
+    }
+    makeCoffee() {
+        this.boilWater();
+        this.addCoffee();
+        this.addMilk(); 
+        console.log("Coffee is ready");
+    }
+}
+const c = new coffeeMachine();
+c.makeCoffee();

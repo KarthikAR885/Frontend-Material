@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Username Validation</title>
+</head>
+<body>
+  <form>
+    <center>
+        <h1>Registration Form</h1>
+    <!-- Not empty,Between 3–15 characters,Only letters, numbers, underscores -->
+    <label>Username:</label>
+    <input type="text" id="username">
+    <br><br>
+    <!-- letters, numbers, ., _, - before @,valid domain name after @,a dot + at least 2 letters (e.g., .com, .in) -->
+    <label for="email">Email:</label>
+  <input type="email" id="email" name="email" >
+  <br><br>
+  <!--  -->
+  <label for="password">Password:</label>
+  <input type="password" id="password" name="password" required>
+  <br>
+  <br>
+    <button type="submit">Submit</button>
+    </center>
+    </form>
+
+    <script>
+        let i = documnet.getElementById("username");
+        let f = document.get.querySelector("form");
+        i.addEventListener("keypress", (event) =>{
+            const pattern =/^[a-zA-Z]$/;
+
+            if(!pattern.test(event.key)){
+                event.preventDefault();
+            }
+        });
+            f.addEventListener("submit",() =>{
+                event.preventDefault();
+            });
+            
+            let username = document.getElementById("username").value.trim();
+            let regex = /^[a-zA-Z]+$/;
+            if(username==="") {
+                alert("Warning: Username cannot be empty");
+            } else if(un.length < 3){
+                alert("Warnig:username should more than 3 letters")
+            } else if(un.length < 15){
+                alert("Warnig:username should not  more than 15 letters")
+            } else if(!regex.test(username)){
+                alert("Only letters !numbers, and underscore are not valid");
+            } else {
+                alert("valid name");
+            }
+
+    
+
+    </script>
+</body>
+</html>
